@@ -1,0 +1,61 @@
+# Godot
+.godot/
+*.pid
+*.translation
+*.cfg.bak
+*.import
+*.uid
+
+# Build outputs
+build/
+*.pck
+*.zip
+mod_*.pck
+
+# Extracted game files (not committed - regenerated)
+extracted-pck/
+extracted-files/
+extracted-files-final/
+
+# Tools binaries
+tools/godot/
+tools/gdsdecomp*
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Mod configuration (user-specific)
+user://mod_config.cfg
+mod_config.cfg
