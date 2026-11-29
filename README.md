@@ -1,4 +1,4 @@
-# 5-6 Buckshot Roulette Mod
+# 6 Player Buckshot Roulette Mod Multiplayer
 
 A mod for **Buckshot Roulette** that adds support for **5 and 6 player modes**, expanding the original 4-player game.
 
@@ -47,7 +47,7 @@ The game's PCK (Packed Container) is embedded in `Buckshot Roulette.exe` at offs
 ## 📁 Repository Structure
 
 ```
-5-6-buckshot-roulette-mod/
+6-Player-Buckshot-Roulette-Mod-Multiplayer/
 ├── docs/
 │   ├── MODDING_PLAN.md       # Detailed modding plan
 │   ├── MODLOG.md             # Development log
@@ -97,8 +97,8 @@ The game's PCK (Packed Container) is embedded in `Buckshot Roulette.exe` at offs
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/5-6-buckshot-roulette-mod.git
-cd 5-6-buckshot-roulette-mod
+git clone https://github.com/3bdelrahmanashraf/6-Player-Buckshot-Roulette-Mod-Multiplayer.git
+cd 6-Player-Buckshot-Roulette-Mod-Multiplayer
 
 # Extract game PCK (run once)
 python tools/extract_pck.py
