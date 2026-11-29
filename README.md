@@ -13,7 +13,6 @@ A mod for **Buckshot Roulette** that adds support for **5 and 6 player modes**, 
 | **Architecture** | x64 Windows, Vulkan |
 | **Mod Type** | PCK Overlay (no game file modification) |
 | **Anti-Cheat** | None |
-| **Repository** | https://github.com/3bdelrahmanashraf/6-Player-Buckshot-Roulette-Mod-Multiplayer |
 
 ### Goals
 - **5 Player Mode**: Add 1 extra player seat with pentagon table layout, adjusted turn order, camera FOV 90°
